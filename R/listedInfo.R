@@ -53,7 +53,8 @@ getStockList <- function() {
 }
 
 
-#' @importFrom rvest html_table %>%
+#' @importFrom rvest html_table
+#' @importFrom magrittr %>%
 #' @importFrom xml2 read_html
 #' @importFrom data.table rbindlist
 getStockList_unit <- function(feature, tPage, exName) {

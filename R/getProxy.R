@@ -4,7 +4,8 @@
 #' @references
 #' www.free-proxy-list.net
 #' @return The sum of \code{x} and \code{y}.
-#' @importFrom rvest html_table %>%
+#' @importFrom rvest html_table
+#' @importFrom magrittr %>%
 #' @importFrom xml2 read_html
 
 
