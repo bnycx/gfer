@@ -1,3 +1,10 @@
+gfer 0.1.13
+==========
+Date: 2026-12-17
+
+- fix CRAN check ERROR: import `%>%` from magrittr instead of rvest, since rvest >= 1.1.0 no longer re-exports the magrittr pipe
+
+
 gfer 0.1.12
 ==========
 Date: 2022-2-4

@@ -13,7 +13,8 @@
 #' it blank.
 #' @return A table of PPP projects collected from your input page
 #' @importFrom httr GET timeout content
-#' @importFrom rvest html_table %>%
+#' @importFrom rvest html_table
+#' @importFrom magrittr %>%
 #' @importFrom xml2 read_html
 #' @references
 #' http://datacenter.mee.gov.cn/report/getCountGraph.do?type=runQianWater

@@ -1,8 +1,8 @@
 Package: gfer
 Type: Package
 Title: Green Finance and Environmental Risk
-Version: 0.1.12
-Date: 2022-2-4
+Version: 0.1.13
+Date: 2026-12-17
 Authors@R: person("Yuanchao", "Xu", email = "xuyuanchao37@gmail.com",
                   role = c("aut", "cre"))
 Description: Focuses on data collecting, analyzing and visualization in green finance and environmental 
@@ -13,6 +13,7 @@ Encoding: UTF-8
 License: GPL-2
 LazyData: true
 Imports:
+    magrittr,
     rvest,
     xml2,
     jsonlite,
@@ -28,7 +29,7 @@ Imports:
     googlesheets4,
     gsheet
 Depends: R (>= 2.10)
-RoxygenNote: 7.1.2
+RoxygenNote: 7.2.3
 URL: https://bnycx.github.io/gfer/
 BugReports: https://github.com/bnycx/gfer/issues
 Repository: CRAN

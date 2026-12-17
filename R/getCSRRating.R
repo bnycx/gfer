@@ -8,7 +8,8 @@
 #' Get CSR ratings and reports of different companies from http://stockdata.stock.hexun.com/zrbg/
 #' @return A table of CSR ratings collected from your input page
 #' @importFrom V8 v8
-#' @importFrom rvest html_table %>%
+#' @importFrom rvest html_table
+#' @importFrom magrittr %>%
 #' @importFrom httr content use_proxy
 #' @importFrom stringi stri_replace_last_fixed stri_replace_first_fixed
 #' @importFrom jsonlite fromJSON
